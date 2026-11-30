@@ -1,0 +1,21 @@
+AGGIORNARE L'APP SPAZIO NEL WORKER CLOUDFLARE
+
+Il pacchetto contiene l'app aggiornata senza sincronizzazione Google Drive. Non contiene note o registrazioni personali.
+
+REQUISITI
+- Node.js installato su Windows.
+- Accesso al tuo account Cloudflare.
+
+PASSAGGI
+1. Estrai tutto lo ZIP in una cartella.
+2. Apri PowerShell dentro la cartella estratta (quella con wrangler.jsonc).
+3. Esegui: npx wrangler login
+4. Completa l'accesso Cloudflare nella finestra browser che si apre.
+5. Esegui: npx wrangler deploy
+6. Se compare una richiesta di installare Wrangler, confermala. La configurazione aggiorna il Worker chiamato lively-disk-35c4.
+7. Riapri https://lively-disk-35c4.simone-mulonia.workers.dev/ .
+
+Non caricare file personali nell'app durante la pubblicazione. I dati vengono conservati localmente nel browser di ciascun dispositivo.
+
+CONDIVISIONE
+Il pulsante “Condividi l'app” invia solo il link. Ogni amico avrà note e calendario propri, conservati nel suo browser.
