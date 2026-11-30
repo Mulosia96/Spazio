@@ -41,3 +41,6 @@ Completa l’accesso Cloudflare nella finestra che si apre. La configurazione de
 
 Per Teams, importa i file di registrazione o trascrizione scaricati da Teams; la registrazione dal microfono non acquisisce l'audio di Teams automaticamente. La trascrizione automatica a pagamento su Google Cloud è stata lasciata disattivata. Condividere il link non condivide i dati: ogni amico crea il proprio spazio locale. L'eventuale copia già esistente dei dati su Google Drive non viene eliminata dall'app.
 
+## Memoria del progetto
+
+Per consultare decisioni, modifiche, verifiche e problemi nel tempo, leggi [MEMORIA_PROGETTO.md](MEMORIA_PROGETTO.md).
