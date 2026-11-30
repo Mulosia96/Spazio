@@ -1,0 +1,13 @@
+# Pubblicare Spazio
+
+Il pacchetto contiene la pagina dell’app e il collegamento a Google Drive. Pubblicarlo crea un indirizzo web pubblico dell’app; gli appunti e le registrazioni non sono dentro questo pacchetto. I dati vengono salvati nel browser e, solo dopo l’autorizzazione dell’utente, nel suo Google Drive.
+
+## Passaggi
+
+1. Accedi a Cloudflare e apri **Workers & Pages**.
+2. Scegli **Create application**, poi **Pages** e **Use direct upload**.
+3. Dai un nome al progetto e carica `pacchetto-spazio-cloudflare.zip`.
+4. Cloudflare pubblica il sito e mostra un indirizzo `https://<nome>.pages.dev`.
+5. Apri quell’indirizzo e mandami l’URL. Va autorizzato come origine del client OAuth Google; poi inserirò il client ID nel file `config.js` e preparerò il pacchetto aggiornato.
+
+Non serve acquistare un dominio. Il primo caricamento non collega Google Drive e non trasmette i tuoi dati. Per accendere la sincronizzazione servirà completare la configurazione OAuth e dare il consenso a Drive.
