@@ -35,6 +35,7 @@ File di continuità per annotare decisioni, modifiche, verifiche, risultati e pr
 - Aggiunta la configurazione Cloudflare Worker e la relativa cartella `public/`.
 - Aggiunto il bundle `pubblicazione/`, incluse le istruzioni e i file di sincronizzazione.
 - Aggiunto `.gitignore` per impedire il caricamento futuro di cache e file locali sensibili.
+- Aggiornato `README.md` con un collegamento diretto a questa memoria, così resta facile da trovare nelle sessioni future.
 
 **Esito:** i commit di caricamento sono comparsi nella pagina del repository e le cartelle `pacchetto-worker` e `pubblicazione` risultano presenti. La visibilità privata è stata verificata.
 
